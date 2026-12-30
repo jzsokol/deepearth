@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepEarth Solutions</title>
+<meta name="claude:search" content="Corporate website for DeepEarth Solutions, a company converting heavy machinery into remotely operated and autonomous equipment run from a central command center. Visitors watch cinematic worksite and control-room footage, read how the retrofit works, explore applications in demolition, hazardous sites and defense, follow the roadmap to autonomous and lunar worksites, and send a partnership inquiry. Dark, cinematic industrial-tech design with deep green brand accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080c0a;--bg2:#0e1411;--line:rgba(255,255,255,.12);--ink:#eef2ee;--mute:#a3b0a8;--brand:#1c6b43;--sig:#5ad38f;--teal:#4f8fae;--paper:#f2f3ef;--paper-ink:#0f1512;--disp:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Barlow,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,60px)}
+p{margin:0}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,128px) 0}
+.kick{font:600 15px/1.2 var(--disp);color:var(--sig);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 4px rgba(90,211,143,.18)}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Barlow,sans-serif;text-decoration:none;border:1px solid var(--line);transition:background .2s,color .2s,border-color .2s}
+.btn.pri{background:var(--ink);color:#08100c;border-color:var(--ink)}
+.btn.pri:hover{background:var(--sig);border-color:var(--sig)}
+.btn.ghost:hover{border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,backdrop-filter .3s}
+.nav.solid{background:rgba(8,12,10,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{height:38px;width:auto}
+.logo b{font:700 25px/1 var(--disp);letter-spacing:-.01em}
+.logo small{display:block;font:600 10.5px/1 var(--disp);letter-spacing:.32em;color:var(--mute);margin-top:4px}
+.links{display:flex;gap:30px;align-items:center}
+.links a{text-decoration:none;font-weight:500;font-size:15.5px;color:#d9e0db}
+.links a:hover{color:#fff}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;height:44px;padding:0 18px;font:600 15px Barlow,sans-serif}
+@media(max-width:940px){.links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:rgba(8,12,10,.97);padding:8px max(5vw,18px) 24px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:13px 0;font-size:19px;width:100%;border-bottom:1px solid var(--line)}.links .btn{margin-top:18px;border-bottom:1px solid var(--ink)}.menu{display:block}}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="DeepEarth Solutions home"><img src="assets/mark-white.png" alt=""><span><b>DeepEarth</b><small>SOLUTIONS</small></span></a>
+    <nav class="links" id="links">
+      <a href="#technology">Technology</a>
+      <a href="#command">Command center</a>
+      <a href="#applications">Applications</a>
+      <a href="#autonomy">Autonomy</a>
+      <a href="#moon">Beyond Earth</a>
+      <a class="btn pri" href="#contact">Partner with us</a>
+    </nav>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,12,10,.55) 0%,rgba(8,12,10,.08) 30%,rgba(8,12,10,.35) 60%,rgba(8,12,10,.96) 100%),linear-gradient(90deg,rgba(8,12,10,.7),rgba(8,12,10,0) 65%)}
+.hero .wrap{width:100%;padding-bottom:clamp(40px,7vw,84px);padding-top:140px}
+.hero h1{font-size:clamp(46px,7.6vw,108px);max-width:12ch;letter-spacing:-.02em}
+.hero .lede{color:#dfe6e1;margin-top:22px;max-width:54ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.ticker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(44px,6vw,80px);border-top:1px solid rgba(255,255,255,.22)}
+.ticker div{padding:18px 18px 0 0;font:600 17px/1.3 var(--disp);color:#e6ece8}
+.ticker span{display:block;font:500 14px/1.4 Barlow,sans-serif;color:var(--mute);margin-top:4px}
+@media(max-width:640px){.ticker{grid-template-columns:1fr}.ticker div{padding:14px 0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="hero" id="top">
+  <img class="poster" src="assets/hero-poster.jpg" alt="">
+  <video id="heroVid" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="wrap">
+    <div class="kick">Remote &amp; autonomous heavy machinery</div>
+    <h1>Run the worksite from anywhere.</h1>
+    <p class="lede">DeepEarth converts excavators, dozers and loaders into remotely operated equipment, so an entire worksite can be commanded from one central control room, far from danger.</p>
+    <div class="cta"><a class="btn pri" href="#contact">Start a pilot project</a><a class="btn ghost" href="#technology">See how it works</a></div>
+    <div class="ticker">
+      <div>Remote today<span>Operators leave the cab, not the job</span></div>
+      <div>Autonomous tomorrow<span>AI-driven fleets, supervised by people</span></div>
+      <div>Earth, then the Moon<span>Worksites without borders</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.statement{background:var(--paper);color:var(--paper-ink)}
+.statement .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.statement h2{font-size:clamp(36px,5vw,68px)}
+.statement p{font-size:18px;color:#3d4a43;max-width:52ch}
+.statement p+p{margin-top:16px}
+.statement .kick{color:var(--brand)}.statement .kick::before{background:var(--brand);box-shadow:0 0 0 4px rgba(28,107,67,.15)}
+@media(max-width:820px){.statement .wrap{grid-template-columns:1fr}}
+</style>
+<section class="statement band" id="mission">
+  <div class="wrap">
+    <div><div class="kick">Our mission</div><h2>The most dangerous seat on a worksite is in the cab. We are taking the operator out of it.</h2></div>
+    <div>
+      <p>Heavy machinery still depends on a person sitting inside it, exposed to collapse, dust, heat, toxic material and, in conflict zones, hostile fire.</p>
+      <p>DeepEarth keeps the skill and judgement of experienced operators and moves them to a safe, connected command center. From there, one team can run machines across many sites, around the clock.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px;border-radius:18px;overflow:hidden}
+.step{background:var(--bg);padding:30px 26px 34px;display:flex;flex-direction:column;gap:14px;min-height:300px}
+.step i{font:700 15px/1 var(--disp);font-style:normal;color:var(--sig);display:flex;align-items:center;gap:10px}
+.step i::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(90,211,143,.6),transparent)}
+.step h3{font-size:30px}
+.step p{color:var(--mute);font-size:16px}
+.step svg{width:44px;height:44px;margin-top:auto;stroke:var(--ink);fill:none;stroke-width:1.5;opacity:.85}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.step{min-height:0}}
+@media(max-width:820px){.split{grid-template-columns:1fr;gap:18px}}
+</style>
+<section class="band" id="technology">
+  <div class="wrap">
+    <div class="split">
+      <div><div class="kick">Technology</div><h2>From a single machine to a connected worksite.</h2></div>
+      <p class="lede">Our system is designed to retrofit the fleets contractors already own, rather than replace them. Every machine becomes a node in one network that people, and increasingly AI, can command.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.command{position:relative;background:#050807;overflow:hidden}
+.command .media{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#000 url(assets/command-poster.jpg) center/cover;margin-top:52px;box-shadow:0 40px 120px -40px rgba(28,107,67,.55)}
+.command .media video{width:100%;height:100%;object-fit:cover}
+.live{position:absolute;left:20px;top:20px;display:flex;gap:10px;align-items:center;background:rgba(5,8,7,.7);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:600 14px/1 var(--disp)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff5a4f;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
+.feats h3{font-size:22px;margin-bottom:8px}
+.feats p{color:var(--mute);font-size:15.5px}
+.feats div{border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.feats{grid-template-columns:1fr}}
+</style>
+<section class="command band" id="command">
+  <div class="wrap">
+    <div class="split">
+      <div><div class="kick">Command center</div><h2>One room. Every machine. Every site.</h2></div>
+      <p class="lede">Operators sit at purpose-built control stations with live multi-camera views, machine telemetry and site maps. A supervisor sees the entire operation on one wall.</p>
+    </div>
+    <div class="media">
+      <video src="assets/command.mp4" poster="assets/command-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DeepEarth command center with operators monitoring remote machines"></video>
+      <span class="live">Live operations</span>
+    </div>
+    <div class="feats">
+      <div><h3>Multi-machine control</h3><p>Operators switch between machines and sites from a single station, instead of commuting to one cab.</p></div>
+      <div><h3>Total site awareness</h3><p>Camera feeds, positioning and sensor data combine into one live picture of the worksite.</p></div>
+      <div><h3>Secure connectivity</h3><p>Resilient links designed for remote, rugged and contested environments.</p></div>
+      <div><h3>Every action recorded</h3><p>Each movement is logged, giving owners data for safety reviews, billing and planning.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.cab .media{border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:#000 url(assets/cab-poster.jpg) center/cover}
+.cab .media video{width:100%;height:100%;object-fit:cover}
+.cab ul{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0}
+.cab li{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:17px}
+.cab li b{font:700 17px/1.4 var(--disp);color:var(--sig);min-width:110px}
+@media(max-width:860px){.cab{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0;background:#050807">
+  <div class="wrap cab">
+    <div class="media"><video src="assets/cab.mp4" poster="assets/cab-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="An empty excavator cab working on a demolition site"></video></div>
+    <div>
+      <div class="kick">The empty seat</div>
+      <h2>Same machine. Same power. Nobody in harm's way.</h2>
+      <ul>
+        <li><b>Safety</b>Operators are removed from collapse, dust, vibration and toxic exposure.</li>
+        <li><b>Productivity</b>Shift changes happen at a desk, not on site, so machines keep working.</li>
+        <li><b>Talent</b>Skilled operators can work from anywhere, widening the pool of people who can run a site.</li>
+        <li><b>Reach</b>Sites that were too dangerous or too remote become workable.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:52px}
+.app{position:relative;border-radius:18px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;isolation:isolate;background:#111}
+.app img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s}
+.app::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(5,8,7,.94) 88%)}
+.app:hover img{transform:scale(1.05)}
+.app div{padding:24px}
+.app h3{font-size:30px;margin-bottom:10px}
+.app p{color:#c8d1cb;font-size:15.5px}
+@media(max-width:1020px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}.app{min-height:380px}}
+@media(max-width:560px){.apps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="applications">
+  <div class="wrap">
+    <div class="split">
+      <div><div class="kick">Applications</div><h2>Built for the jobs people shouldn't have to be inside.</h2></div>
+      <p class="lede">Wherever heavy equipment meets real danger, remote operation changes what is possible.</p>
+    </div>
+    <div class="apps" id="apps"></div>
+  </div>
+</section>
+
+<style>
+.road{background:var(--paper);color:var(--paper-ink)}
+.road .kick{color:var(--brand)}.road .kick::before{background:var(--brand);box-shadow:0 0 0 4px rgba(28,107,67,.15)}
+.road .lede{color:#45524b}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:60px;position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,var(--brand) 0 25%,rgba(15,21,18,.18) 25%)}
+.stage{position:relative;padding:44px 24px 0 0}
+.stage::before{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--paper);border:2px solid rgba(15,21,18,.3)}
+.stage.now::before{background:var(--brand);border-color:var(--brand);box-shadow:0 0 0 6px rgba(28,107,67,.18)}
+.stage em{font:600 14px/1 var(--disp);font-style:normal;color:#6a766f}
+.stage.now em{color:var(--brand)}
+.stage h3{font-size:28px;margin:10px 0 10px}
+.stage p{color:#45524b;font-size:16px}
+@media(max-width:900px){.track{grid-template-columns:1fr}.track::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--brand) 0 22%,rgba(15,21,18,.18) 22%)}.stage{padding:0 0 34px 48px}}
+</style>
+<section class="road band" id="autonomy">
+  <div class="wrap">
+    <div class="split">
+      <div><div class="kick">The road to autonomy</div><h2>Remote operation is the first step, not the last.</h2></div>
+      <p class="lede">Every hour of remote operation produces data on how expert operators work. That data trains the AI that will run tomorrow's fully autonomous worksites.</p>
+    </div>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<style>
+.moon{position:relative;min-height:92svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#000}
+.moon video,.moon .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.moon::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,0) 75%)}
+.moon .wrap{width:100%}
+.moon h2{font-size:clamp(44px,6.6vw,92px);max-width:9ch}
+.moon .lede{color:#d7ddda;margin-top:22px;max-width:46ch}
+</style>
+<section class="moon" id="moon">
+  <img class="poster" src="assets/moon-poster.jpg" alt="">
+  <video src="assets/moon.mp4" poster="assets/moon-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="An excavator working on the lunar surface with Earth on the horizon"></video>
+  <div class="wrap">
+    <div class="kick">Beyond Earth</div>
+    <h2>And then, the Moon.</h2>
+    <p class="lede">The same technology that lets an operator in a command center run a demolition site across the country could one day build infrastructure on the lunar surface, where no one can sit in the cab at all.</p>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:8px;font-size:14.5px;color:var(--mute);font-weight:500}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:13px 14px;min-height:48px;width:100%}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sig)}
+form .btn{grid-column:1/-1;justify-self:start;cursor:pointer}
+.note{grid-column:1/-1;font-size:14px;color:var(--mute)}
+.ok{grid-column:1/-1;padding:16px;border-radius:12px;background:rgba(90,211,143,.12);border:1px solid rgba(90,211,143,.4);display:none}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact" style="background:var(--bg2);border-top:1px solid var(--line)">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Work with us</div>
+      <h2>Put your first machine on the network.</h2>
+      <p class="lede" style="margin-top:20px">We are partnering with contractors, demolition firms, mining operators and defense organizations on early deployments. Tell us about your site.</p>
+    </div>
+    <form id="form">
+      <label>Name<input id="f-name" name="name" required autocomplete="name"></label>
+      <label>Organization<input id="f-org" name="org" autocomplete="organization"></label>
+      <label>Work email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
+      <label>Interest<select id="f-type" name="type"><option>Pilot project</option><option>Defense &amp; government</option><option>Investment</option><option>Careers</option><option>Press</option></select></label>
+      <label class="full">Tell us about your site<textarea id="f-msg" name="msg" placeholder="Machines, location, type of work"></textarea></label>
+      <button class="btn pri" type="submit">Send inquiry</button>
+      <p class="note">Preview site: this form is not yet connected to an inbox.</p>
+      <p class="ok" id="ok" role="status">Preview only: your message was not sent. The form will be connected when the site goes live.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:22px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="assets/mark-white.png" alt="" style="height:30px"><span><b style="font-size:21px">DeepEarth</b><small>SOLUTIONS</small></span></a>
+    <nav><a href="#technology">Technology</a><a href="#command">Command center</a><a href="#applications">Applications</a><a href="#autonomy">Autonomy</a><a href="#contact">Contact</a></nav>
+    <span>© 2026 DeepEarth Solutions. Footage shown is illustrative.</span>
+  </div>
+</footer>
+
+<script>
+{
+const steps=[
+ ['Retrofit','A control kit is fitted to existing excavators, dozers and loaders, keeping the machines contractors already trust.','<path d="M8 34h22l6-10h4M12 34v4M28 34v4M14 24l8-12 8 4-4 8"/><circle cx="22" cy="12" r="2"/>'],
+ ['Connect','Cameras, sensors and telemetry stream over a secure link, giving operators a full view around the machine.','<path d="M6 22a22 22 0 0 1 32 0M11 27a15 15 0 0 1 22 0M16 32a8 8 0 0 1 12 0"/><circle cx="22" cy="37" r="2"/>'],
+ ['Command','Operators run machines from ergonomic control stations in a central command center, near or far from the site.','<rect x="5" y="8" width="34" height="20" rx="2"/><path d="M15 36h14M22 28v8"/>'],
+ ['Automate','AI progressively takes on repetitive tasks, with people supervising whole fleets rather than single machines.','<circle cx="22" cy="22" r="6"/><path d="M22 4v8M22 32v8M4 22h8M32 22h8M9 9l6 6M29 29l6 6M35 9l-6 6M15 29l-6 6"/>']];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="step"><i>Step ${i+1}</i><h3>${s[0]}</h3><p>${s[1]}</p><svg viewBox="0 0 44 44" aria-hidden="true">${s[2]}</svg></article>`).join('');
+
+const apps=[
+ ['demolition.jpg','Demolition','Bring down structures and clear rubble without placing operators under unstable buildings.'],
+ ['quarry.jpg','Hazardous environments','Mines, quarries, contaminated ground and disaster zones, worked from a safe distance.'],
+ ['fleet.jpg','Defense','Engineering, fortification and logistics work in contested areas, with crews kept out of the line of fire.'],
+ ['digital.jpg','Construction &amp; earthworks','Coordinated fleets on large sites, run continuously from one command center.']];
+document.getElementById('apps').innerHTML=apps.map(a=>`<article class="app"><img src="assets/${a[0]}" alt=""><div><h3>${a[1]}</h3><p>${a[2]}</p></div></article>`).join('');
+
+const stages=[
+ ['Now','Remote operation','Skilled operators control machines from the command center, with full visibility and safety.',1],
+ ['Next','Assisted autonomy','Machines carry out defined tasks on their own, such as trenching or loading, while operators supervise.'],
+ ['Vision','Autonomous worksites','AI plans and coordinates entire fleets; people set goals and manage exceptions.'],
+ ['Horizon','Off-world construction','Autonomous, remotely supervised machines prepare ground and build on the Moon.']];
+document.getElementById('track').innerHTML=stages.map(s=>`<div class="stage${s[3]?' now':''}"><em>${s[0]}</em><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'});
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded',false);menu.textContent='Menu'}});
+
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
+else{document.querySelectorAll('video').forEach(v=>{const p=v.play();p&&p.catch(()=>{})})}
+
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';e.target.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
